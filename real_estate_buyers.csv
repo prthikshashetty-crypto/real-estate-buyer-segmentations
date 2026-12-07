@@ -1,0 +1,501 @@
+client_id,client_type,gender,country,region,age,acquisition_purpose,loan_applied,referral_channel,satisfaction_score,KMeans_Cluster,Hierarchical_Cluster
+1001,Individual,Female,Canada,North,31,Investment,No,Referral,3,1,2
+1002,Corporate,Other,India,East,60,Investment,Yes,Online,2,2,1
+1003,Individual,Male,Canada,West,34,Investment,No,Referral,4,1,3
+1004,Individual,Male,India,North,52,Personal Use,Yes,Advertisement,4,0,2
+1005,Individual,Male,USA,East,28,Investment,No,Online,4,1,0
+1006,Individual,Male,UAE,East,63,Personal Use,Yes,Agent,2,0,0
+1007,Individual,Male,India,North,63,Investment,No,Advertisement,3,1,2
+1008,Corporate,Male,Canada,Central,57,Investment,Yes,Online,5,2,1
+1009,Individual,Male,USA,East,41,Investment,No,Agent,3,1,0
+1010,Individual,Female,India,Central,25,Investment,Yes,Referral,1,3,0
+1011,Individual,Other,UK,North,28,Personal Use,Yes,Agent,4,0,2
+1012,Corporate,Male,UAE,Central,22,Personal Use,Yes,Advertisement,3,2,1
+1013,Corporate,Female,India,South,65,Investment,Yes,Referral,5,2,1
+1014,Individual,Female,USA,West,66,Personal Use,Yes,Online,1,0,3
+1015,Individual,Other,UK,East,63,Investment,Yes,Referral,2,3,0
+1016,Individual,Male,Australia,West,68,Investment,No,Online,2,1,3
+1017,Individual,Other,USA,Central,34,Investment,Yes,Online,5,3,0
+1018,Individual,Male,USA,East,43,Investment,No,Agent,1,1,0
+1019,Individual,Female,UK,Central,42,Personal Use,No,Agent,4,1,0
+1020,Individual,Female,USA,South,43,Investment,No,Agent,3,1,0
+1021,Individual,Female,UK,North,49,Investment,No,Advertisement,1,1,2
+1022,Individual,Female,India,East,30,Personal Use,No,Advertisement,2,1,0
+1023,Individual,Other,UK,South,47,Investment,Yes,Agent,5,3,0
+1024,Individual,Male,UK,South,30,Investment,Yes,Advertisement,5,3,0
+1025,Individual,Male,UAE,East,36,Investment,Yes,Referral,3,3,0
+1026,Individual,Other,UK,Central,31,Personal Use,No,Referral,5,1,0
+1027,Individual,Male,UK,South,45,Investment,Yes,Advertisement,5,3,0
+1028,Individual,Female,Australia,West,63,Personal Use,Yes,Advertisement,1,0,3
+1029,Individual,Male,India,South,29,Investment,Yes,Referral,4,3,0
+1030,Individual,Female,UAE,Central,45,Investment,Yes,Online,3,3,0
+1031,Individual,Other,Australia,Central,37,Personal Use,Yes,Referral,1,0,0
+1032,Individual,Male,Canada,West,47,Investment,No,Referral,4,1,3
+1033,Individual,Other,India,South,48,Investment,Yes,Advertisement,1,3,0
+1034,Corporate,Male,India,Central,58,Personal Use,No,Referral,1,2,1
+1035,Corporate,Female,Canada,East,25,Personal Use,No,Advertisement,5,2,1
+1036,Corporate,Other,UK,North,45,Personal Use,No,Advertisement,4,2,1
+1037,Individual,Male,Australia,North,40,Personal Use,No,Agent,3,1,2
+1038,Individual,Female,USA,North,57,Personal Use,No,Referral,3,1,2
+1039,Individual,Other,UAE,South,60,Investment,Yes,Online,4,3,0
+1040,Individual,Other,USA,West,31,Personal Use,Yes,Agent,5,0,3
+1041,Individual,Male,Canada,Central,46,Investment,Yes,Advertisement,2,3,0
+1042,Individual,Male,India,East,39,Investment,No,Advertisement,1,1,0
+1043,Individual,Male,India,East,40,Investment,Yes,Online,5,3,0
+1044,Corporate,Female,UAE,South,57,Personal Use,Yes,Advertisement,4,2,1
+1045,Individual,Male,India,North,31,Personal Use,No,Referral,1,1,2
+1046,Individual,Other,India,South,54,Investment,No,Agent,3,1,0
+1047,Individual,Other,UAE,West,26,Personal Use,No,Advertisement,2,1,3
+1048,Individual,Male,Australia,West,68,Personal Use,No,Advertisement,3,1,3
+1049,Individual,Male,Australia,Central,56,Personal Use,Yes,Online,4,0,0
+1050,Individual,Other,UAE,Central,65,Personal Use,No,Referral,1,1,0
+1051,Corporate,Female,Canada,West,55,Investment,No,Advertisement,4,2,1
+1052,Individual,Male,India,West,54,Investment,Yes,Online,1,3,3
+1053,Corporate,Male,India,West,42,Personal Use,Yes,Advertisement,5,2,1
+1054,Corporate,Other,Canada,South,38,Investment,No,Online,2,2,1
+1055,Individual,Male,Australia,West,43,Personal Use,Yes,Online,5,0,3
+1056,Corporate,Female,UK,East,69,Personal Use,No,Referral,5,2,1
+1057,Individual,Other,UK,North,58,Investment,No,Advertisement,4,1,2
+1058,Individual,Male,UK,West,36,Investment,Yes,Referral,2,3,3
+1059,Individual,Other,Australia,North,56,Investment,Yes,Online,1,3,2
+1060,Individual,Male,Australia,South,49,Personal Use,No,Agent,1,1,0
+1061,Individual,Male,Canada,North,28,Investment,No,Advertisement,3,1,2
+1062,Individual,Male,India,South,53,Personal Use,No,Agent,1,1,0
+1063,Corporate,Female,Canada,East,32,Investment,Yes,Advertisement,4,2,1
+1064,Individual,Female,Canada,South,31,Investment,No,Referral,5,1,0
+1065,Individual,Other,Australia,South,30,Personal Use,No,Referral,5,1,0
+1066,Individual,Male,UK,Central,35,Personal Use,No,Referral,5,1,0
+1067,Individual,Male,USA,West,34,Personal Use,No,Referral,2,1,3
+1068,Corporate,Female,India,West,46,Personal Use,No,Referral,1,2,1
+1069,Individual,Male,Australia,East,23,Personal Use,Yes,Agent,4,0,0
+1070,Corporate,Female,UK,East,56,Personal Use,No,Referral,2,2,1
+1071,Individual,Male,USA,West,28,Personal Use,No,Online,3,1,3
+1072,Individual,Other,USA,Central,42,Personal Use,No,Online,4,1,0
+1073,Individual,Male,Australia,West,39,Investment,No,Agent,4,1,3
+1074,Corporate,Male,UAE,Central,24,Personal Use,Yes,Advertisement,4,2,1
+1075,Individual,Female,India,East,63,Personal Use,Yes,Online,5,0,0
+1076,Individual,Male,USA,North,60,Investment,Yes,Advertisement,4,3,2
+1077,Individual,Male,Australia,East,62,Personal Use,No,Agent,1,1,0
+1078,Individual,Female,Australia,East,32,Investment,No,Advertisement,4,1,0
+1079,Individual,Other,UK,South,60,Investment,Yes,Advertisement,5,3,0
+1080,Individual,Other,UAE,South,45,Personal Use,Yes,Advertisement,4,0,0
+1081,Corporate,Female,India,South,67,Investment,Yes,Advertisement,3,2,1
+1082,Individual,Female,Canada,South,40,Personal Use,No,Agent,3,1,0
+1083,Individual,Female,UK,Central,25,Investment,No,Online,5,1,0
+1084,Individual,Female,USA,West,47,Investment,Yes,Referral,1,3,3
+1085,Individual,Female,USA,North,59,Investment,Yes,Advertisement,1,3,2
+1086,Individual,Other,UK,East,63,Personal Use,Yes,Online,2,0,0
+1087,Individual,Other,Australia,Central,53,Personal Use,No,Online,5,1,0
+1088,Individual,Female,USA,North,60,Investment,No,Agent,4,1,2
+1089,Corporate,Male,UAE,Central,66,Investment,No,Online,5,2,1
+1090,Individual,Female,India,Central,67,Personal Use,Yes,Agent,2,0,0
+1091,Individual,Male,UAE,East,57,Personal Use,Yes,Advertisement,5,0,0
+1092,Individual,Female,USA,West,61,Investment,No,Advertisement,5,1,3
+1093,Individual,Female,Canada,South,58,Investment,Yes,Referral,2,3,0
+1094,Individual,Other,India,West,54,Personal Use,No,Referral,1,1,3
+1095,Individual,Male,India,East,57,Personal Use,Yes,Referral,4,0,0
+1096,Individual,Male,UK,East,24,Personal Use,Yes,Online,2,0,0
+1097,Individual,Other,UK,East,30,Personal Use,Yes,Advertisement,3,0,0
+1098,Individual,Other,Canada,North,29,Personal Use,Yes,Agent,1,0,2
+1099,Individual,Other,Australia,West,54,Investment,No,Referral,3,1,3
+1100,Individual,Other,India,West,27,Personal Use,Yes,Agent,1,0,3
+1101,Individual,Male,Canada,Central,62,Investment,No,Agent,4,1,0
+1102,Individual,Male,UK,Central,60,Personal Use,No,Referral,4,1,0
+1103,Individual,Female,UK,Central,25,Investment,No,Advertisement,5,1,0
+1104,Individual,Female,India,East,34,Personal Use,Yes,Referral,3,0,0
+1105,Corporate,Other,UAE,West,23,Personal Use,No,Agent,1,2,1
+1106,Individual,Other,USA,East,26,Investment,No,Referral,4,1,0
+1107,Individual,Other,UK,North,65,Investment,No,Agent,2,1,2
+1108,Individual,Female,Australia,Central,48,Personal Use,Yes,Agent,4,0,0
+1109,Individual,Female,Australia,East,53,Personal Use,Yes,Referral,2,0,0
+1110,Individual,Female,UK,East,42,Personal Use,No,Online,1,1,0
+1111,Individual,Female,UAE,North,29,Personal Use,Yes,Referral,4,0,2
+1112,Individual,Female,UAE,South,59,Personal Use,No,Online,4,1,0
+1113,Corporate,Female,Canada,West,29,Investment,No,Agent,1,2,1
+1114,Corporate,Female,Australia,South,24,Investment,Yes,Agent,4,2,1
+1115,Individual,Other,Canada,Central,65,Personal Use,No,Online,2,1,0
+1116,Corporate,Other,Australia,East,24,Investment,Yes,Agent,4,2,1
+1117,Corporate,Other,USA,North,43,Investment,Yes,Online,3,2,1
+1118,Individual,Other,USA,North,27,Investment,No,Online,5,1,2
+1119,Corporate,Female,India,West,23,Personal Use,Yes,Agent,2,2,1
+1120,Individual,Male,Canada,South,44,Investment,Yes,Advertisement,3,3,0
+1121,Corporate,Female,UK,West,65,Personal Use,No,Online,1,2,1
+1122,Corporate,Male,Canada,East,23,Investment,No,Referral,2,2,1
+1123,Individual,Other,UK,West,59,Personal Use,Yes,Referral,5,0,3
+1124,Individual,Female,UAE,North,38,Investment,Yes,Agent,5,3,2
+1125,Individual,Other,Canada,North,56,Personal Use,No,Advertisement,1,1,2
+1126,Individual,Female,UAE,Central,55,Personal Use,Yes,Agent,1,0,0
+1127,Corporate,Other,USA,Central,44,Investment,Yes,Advertisement,2,2,0
+1128,Corporate,Male,USA,East,51,Personal Use,Yes,Online,4,2,1
+1129,Individual,Male,India,South,29,Personal Use,Yes,Online,1,0,0
+1130,Individual,Male,Canada,West,43,Personal Use,Yes,Online,4,0,3
+1131,Individual,Female,UAE,East,65,Personal Use,Yes,Online,3,0,0
+1132,Individual,Male,UK,Central,57,Personal Use,Yes,Referral,5,0,0
+1133,Individual,Female,USA,West,26,Personal Use,No,Referral,4,1,3
+1134,Individual,Male,USA,Central,34,Personal Use,No,Agent,5,1,0
+1135,Corporate,Male,UK,West,50,Personal Use,No,Advertisement,4,2,1
+1136,Individual,Female,UAE,South,52,Investment,No,Online,3,1,0
+1137,Individual,Female,UAE,East,68,Investment,No,Online,1,1,0
+1138,Individual,Male,Canada,West,37,Personal Use,Yes,Advertisement,3,0,3
+1139,Individual,Female,Canada,North,63,Personal Use,Yes,Advertisement,1,0,2
+1140,Corporate,Male,Australia,North,51,Investment,Yes,Agent,1,2,1
+1141,Corporate,Female,Australia,West,37,Investment,Yes,Advertisement,5,2,1
+1142,Individual,Other,India,West,33,Investment,No,Online,3,1,3
+1143,Individual,Other,USA,West,38,Personal Use,Yes,Online,4,0,3
+1144,Individual,Other,Canada,North,37,Investment,Yes,Online,3,3,2
+1145,Individual,Other,UAE,North,33,Personal Use,No,Online,5,1,2
+1146,Individual,Other,UK,West,29,Personal Use,Yes,Online,1,0,3
+1147,Individual,Male,UAE,Central,41,Investment,Yes,Agent,5,3,0
+1148,Individual,Other,USA,Central,24,Personal Use,No,Online,2,1,0
+1149,Individual,Other,Australia,South,37,Personal Use,Yes,Agent,2,0,0
+1150,Individual,Other,UAE,East,51,Personal Use,Yes,Online,4,0,0
+1151,Corporate,Other,India,Central,66,Personal Use,Yes,Referral,5,2,1
+1152,Individual,Female,USA,North,44,Investment,Yes,Referral,4,3,2
+1153,Individual,Male,Australia,Central,49,Investment,Yes,Referral,4,3,0
+1154,Individual,Other,UK,South,61,Personal Use,No,Referral,2,1,0
+1155,Corporate,Other,Australia,South,26,Personal Use,No,Agent,4,2,1
+1156,Individual,Other,India,East,41,Investment,No,Agent,2,1,0
+1157,Individual,Male,USA,Central,61,Personal Use,No,Advertisement,1,1,0
+1158,Individual,Female,UK,North,65,Investment,No,Online,5,1,2
+1159,Individual,Male,India,North,22,Personal Use,No,Referral,4,1,2
+1160,Individual,Female,Australia,West,51,Personal Use,Yes,Agent,2,0,3
+1161,Individual,Other,India,North,42,Investment,No,Online,3,1,2
+1162,Individual,Other,USA,East,41,Investment,No,Online,4,1,0
+1163,Individual,Male,Canada,East,27,Investment,Yes,Agent,1,3,0
+1164,Individual,Male,India,North,43,Investment,Yes,Referral,1,3,2
+1165,Individual,Female,India,North,39,Personal Use,No,Advertisement,3,1,2
+1166,Corporate,Female,Australia,West,29,Investment,Yes,Online,2,2,1
+1167,Individual,Male,Australia,North,60,Personal Use,No,Advertisement,4,1,2
+1168,Individual,Female,UK,West,53,Investment,Yes,Referral,2,3,3
+1169,Individual,Male,Australia,West,54,Investment,No,Referral,1,1,3
+1170,Individual,Female,UAE,North,37,Personal Use,Yes,Advertisement,2,0,2
+1171,Individual,Male,USA,South,33,Investment,Yes,Referral,1,3,0
+1172,Individual,Male,USA,South,59,Investment,No,Online,2,1,0
+1173,Individual,Male,Canada,West,55,Investment,No,Advertisement,3,1,3
+1174,Individual,Female,Canada,North,35,Investment,No,Referral,5,1,2
+1175,Individual,Female,USA,South,57,Personal Use,No,Advertisement,3,1,0
+1176,Individual,Female,Canada,North,54,Personal Use,No,Online,3,1,2
+1177,Individual,Male,UK,North,44,Investment,Yes,Referral,5,3,2
+1178,Individual,Female,Australia,North,66,Investment,No,Online,5,1,2
+1179,Corporate,Female,USA,Central,23,Investment,No,Referral,4,2,1
+1180,Individual,Male,Canada,North,62,Personal Use,Yes,Agent,4,0,2
+1181,Individual,Other,USA,Central,42,Personal Use,Yes,Referral,3,0,0
+1182,Individual,Male,UAE,West,23,Personal Use,No,Advertisement,3,1,3
+1183,Corporate,Female,India,South,48,Personal Use,Yes,Referral,1,2,1
+1184,Corporate,Male,Australia,South,30,Investment,Yes,Online,1,2,1
+1185,Individual,Other,USA,South,22,Investment,No,Online,4,1,0
+1186,Individual,Male,India,South,32,Investment,Yes,Referral,4,3,0
+1187,Corporate,Female,Canada,South,24,Personal Use,Yes,Advertisement,1,2,1
+1188,Individual,Other,India,South,44,Investment,No,Agent,1,1,0
+1189,Individual,Female,Australia,South,47,Personal Use,No,Advertisement,2,1,0
+1190,Individual,Other,USA,West,25,Personal Use,Yes,Agent,2,0,3
+1191,Individual,Other,UAE,North,39,Investment,Yes,Online,1,3,2
+1192,Corporate,Male,Canada,East,27,Investment,No,Advertisement,2,2,1
+1193,Corporate,Male,USA,Central,56,Investment,Yes,Agent,5,2,1
+1194,Individual,Female,Australia,East,43,Personal Use,Yes,Referral,4,0,0
+1195,Individual,Male,Canada,East,64,Personal Use,Yes,Online,4,0,0
+1196,Individual,Male,UK,North,36,Investment,No,Referral,1,1,2
+1197,Individual,Other,India,North,43,Investment,Yes,Online,3,3,2
+1198,Corporate,Male,Australia,North,58,Personal Use,Yes,Advertisement,1,2,1
+1199,Corporate,Other,UK,South,63,Investment,No,Advertisement,2,2,1
+1200,Individual,Other,USA,West,33,Personal Use,Yes,Online,3,0,3
+1201,Individual,Other,UAE,South,68,Personal Use,Yes,Online,2,0,0
+1202,Individual,Female,Canada,West,63,Investment,No,Online,5,1,3
+1203,Individual,Female,India,West,59,Investment,No,Advertisement,2,1,3
+1204,Corporate,Female,Canada,East,39,Investment,No,Agent,5,2,1
+1205,Individual,Other,USA,East,66,Investment,No,Referral,5,1,0
+1206,Individual,Female,Canada,West,56,Personal Use,Yes,Referral,2,0,3
+1207,Individual,Female,India,West,51,Personal Use,Yes,Advertisement,2,0,3
+1208,Individual,Male,USA,South,45,Personal Use,No,Referral,5,1,0
+1209,Individual,Female,Canada,South,63,Investment,No,Online,3,1,0
+1210,Individual,Female,UAE,East,51,Personal Use,Yes,Agent,5,0,0
+1211,Individual,Other,Australia,North,35,Investment,No,Referral,4,1,2
+1212,Individual,Other,USA,West,27,Investment,Yes,Agent,5,3,3
+1213,Individual,Other,Australia,South,24,Investment,No,Online,3,1,0
+1214,Individual,Other,USA,East,37,Investment,Yes,Referral,4,3,0
+1215,Individual,Other,UAE,South,28,Investment,No,Advertisement,1,1,0
+1216,Individual,Other,Australia,West,35,Investment,No,Agent,1,1,3
+1217,Individual,Female,UK,West,30,Personal Use,Yes,Online,3,0,3
+1218,Individual,Other,India,Central,36,Investment,No,Agent,5,1,0
+1219,Individual,Other,UK,North,42,Personal Use,Yes,Referral,2,0,2
+1220,Corporate,Male,Canada,Central,56,Personal Use,Yes,Referral,3,2,1
+1221,Individual,Female,UAE,East,23,Investment,Yes,Advertisement,4,3,0
+1222,Individual,Female,UK,South,48,Investment,Yes,Online,4,3,0
+1223,Individual,Female,USA,East,23,Investment,Yes,Online,1,3,0
+1224,Individual,Other,Canada,West,56,Personal Use,No,Advertisement,4,1,3
+1225,Individual,Other,Canada,Central,39,Investment,No,Advertisement,3,1,0
+1226,Individual,Other,UK,Central,35,Personal Use,Yes,Online,4,0,0
+1227,Corporate,Male,UK,Central,41,Investment,No,Agent,3,2,1
+1228,Individual,Other,UAE,East,39,Investment,Yes,Agent,2,3,0
+1229,Corporate,Male,India,West,31,Personal Use,No,Advertisement,1,2,1
+1230,Individual,Female,UK,South,46,Personal Use,No,Agent,4,1,0
+1231,Individual,Other,UK,South,23,Investment,No,Online,3,1,0
+1232,Individual,Male,Australia,East,46,Personal Use,No,Referral,5,1,0
+1233,Individual,Male,USA,Central,54,Personal Use,Yes,Referral,1,0,0
+1234,Individual,Other,Australia,North,57,Personal Use,Yes,Agent,2,0,2
+1235,Individual,Female,Australia,East,52,Personal Use,No,Advertisement,3,1,0
+1236,Individual,Female,Canada,East,35,Personal Use,No,Advertisement,2,1,0
+1237,Individual,Female,India,West,22,Investment,Yes,Advertisement,2,3,3
+1238,Individual,Male,USA,South,67,Investment,No,Advertisement,4,1,0
+1239,Individual,Male,UAE,East,37,Personal Use,Yes,Advertisement,4,0,0
+1240,Individual,Male,UAE,East,67,Investment,Yes,Agent,3,3,0
+1241,Corporate,Male,UK,Central,24,Investment,Yes,Referral,5,2,1
+1242,Corporate,Female,UK,Central,56,Personal Use,No,Referral,3,2,1
+1243,Corporate,Other,UAE,North,62,Investment,Yes,Agent,5,2,1
+1244,Individual,Male,UK,West,27,Personal Use,No,Advertisement,2,1,3
+1245,Individual,Male,India,North,46,Personal Use,Yes,Agent,1,0,2
+1246,Corporate,Female,Australia,Central,34,Investment,No,Referral,3,2,1
+1247,Individual,Other,UK,South,55,Personal Use,No,Online,3,1,0
+1248,Corporate,Other,Canada,Central,29,Personal Use,No,Agent,5,2,1
+1249,Corporate,Female,UK,West,42,Personal Use,Yes,Advertisement,2,2,1
+1250,Corporate,Female,USA,Central,55,Personal Use,Yes,Referral,2,2,1
+1251,Individual,Other,India,West,25,Personal Use,No,Referral,5,1,3
+1252,Individual,Male,USA,West,46,Investment,No,Referral,2,1,3
+1253,Corporate,Other,USA,West,36,Investment,No,Referral,4,2,1
+1254,Individual,Female,Canada,West,25,Personal Use,Yes,Advertisement,1,0,3
+1255,Individual,Male,India,West,66,Personal Use,Yes,Online,3,0,3
+1256,Individual,Male,India,South,33,Investment,Yes,Referral,1,3,0
+1257,Corporate,Female,India,North,53,Personal Use,Yes,Agent,3,2,1
+1258,Individual,Female,India,East,53,Investment,No,Online,4,1,0
+1259,Individual,Female,India,North,49,Personal Use,No,Referral,2,1,2
+1260,Individual,Other,Canada,West,34,Personal Use,Yes,Online,5,0,3
+1261,Individual,Other,UK,South,52,Personal Use,Yes,Agent,4,0,0
+1262,Corporate,Male,USA,Central,35,Personal Use,No,Referral,1,2,1
+1263,Individual,Female,India,South,41,Personal Use,Yes,Agent,5,0,0
+1264,Individual,Male,UK,West,39,Personal Use,Yes,Advertisement,2,0,3
+1265,Corporate,Male,UK,South,50,Personal Use,Yes,Referral,4,2,1
+1266,Individual,Male,USA,South,27,Investment,Yes,Referral,5,3,0
+1267,Individual,Male,Canada,West,53,Investment,Yes,Referral,4,3,3
+1268,Individual,Female,UAE,South,50,Investment,Yes,Referral,4,3,0
+1269,Individual,Male,UAE,East,64,Personal Use,No,Advertisement,2,1,0
+1270,Individual,Female,UK,East,23,Personal Use,Yes,Referral,3,0,0
+1271,Corporate,Female,Australia,South,44,Personal Use,Yes,Online,5,2,1
+1272,Corporate,Other,Australia,Central,40,Personal Use,No,Referral,2,2,1
+1273,Corporate,Female,USA,West,52,Personal Use,No,Advertisement,4,2,1
+1274,Corporate,Other,UAE,East,26,Personal Use,No,Referral,2,2,1
+1275,Individual,Female,UK,Central,40,Personal Use,Yes,Online,3,0,0
+1276,Individual,Female,Canada,South,55,Investment,No,Advertisement,5,1,0
+1277,Individual,Female,UAE,Central,31,Personal Use,Yes,Advertisement,3,0,0
+1278,Individual,Other,UK,North,46,Investment,Yes,Online,1,3,2
+1279,Individual,Other,UK,East,23,Investment,Yes,Online,5,3,0
+1280,Individual,Male,India,South,32,Personal Use,No,Online,3,1,0
+1281,Corporate,Other,Canada,West,52,Personal Use,No,Online,4,2,1
+1282,Individual,Other,India,South,36,Investment,No,Online,5,1,0
+1283,Individual,Other,USA,West,30,Investment,No,Advertisement,5,1,3
+1284,Individual,Other,India,South,44,Personal Use,No,Advertisement,2,1,0
+1285,Individual,Male,India,Central,40,Personal Use,Yes,Referral,4,0,0
+1286,Individual,Other,UAE,Central,30,Investment,Yes,Referral,1,3,0
+1287,Individual,Female,Australia,Central,56,Personal Use,Yes,Agent,3,0,0
+1288,Individual,Female,UK,North,42,Personal Use,Yes,Referral,2,0,2
+1289,Individual,Other,Canada,West,30,Personal Use,No,Referral,3,1,3
+1290,Individual,Other,India,Central,49,Investment,No,Online,1,1,0
+1291,Individual,Female,Canada,North,67,Investment,Yes,Online,1,3,2
+1292,Individual,Female,Australia,West,28,Investment,No,Referral,5,1,3
+1293,Corporate,Male,Australia,South,37,Personal Use,No,Agent,1,2,1
+1294,Individual,Female,India,North,37,Personal Use,Yes,Online,3,0,2
+1295,Individual,Female,USA,East,54,Investment,Yes,Referral,4,3,0
+1296,Individual,Other,India,North,25,Investment,No,Referral,4,1,2
+1297,Individual,Female,UAE,North,25,Investment,No,Advertisement,5,1,2
+1298,Individual,Male,UK,West,60,Personal Use,Yes,Agent,3,0,3
+1299,Individual,Female,USA,South,61,Investment,Yes,Advertisement,3,3,0
+1300,Individual,Other,India,East,38,Investment,Yes,Agent,1,3,0
+1301,Individual,Other,Canada,Central,58,Personal Use,No,Online,3,1,0
+1302,Individual,Female,USA,Central,60,Personal Use,Yes,Agent,2,0,0
+1303,Individual,Other,USA,North,50,Personal Use,Yes,Referral,1,0,2
+1304,Individual,Male,India,West,57,Investment,No,Referral,2,1,3
+1305,Individual,Male,USA,West,59,Personal Use,No,Agent,5,1,3
+1306,Corporate,Female,Canada,Central,60,Personal Use,No,Agent,4,2,1
+1307,Individual,Female,Australia,East,58,Investment,No,Agent,5,1,0
+1308,Individual,Female,USA,South,56,Personal Use,No,Advertisement,4,1,0
+1309,Individual,Other,Australia,East,28,Investment,Yes,Agent,5,3,0
+1310,Individual,Male,Canada,South,48,Investment,Yes,Online,3,3,0
+1311,Individual,Male,India,Central,49,Personal Use,No,Advertisement,2,1,0
+1312,Individual,Other,UK,South,43,Personal Use,No,Advertisement,4,1,0
+1313,Individual,Male,USA,West,35,Personal Use,No,Agent,1,1,3
+1314,Corporate,Female,UK,North,28,Personal Use,No,Online,2,2,1
+1315,Corporate,Female,Canada,North,58,Personal Use,No,Advertisement,1,2,1
+1316,Individual,Female,USA,Central,43,Personal Use,Yes,Referral,2,0,0
+1317,Individual,Male,Australia,West,26,Investment,Yes,Advertisement,2,3,3
+1318,Individual,Female,UAE,East,23,Investment,Yes,Agent,5,3,0
+1319,Individual,Other,UK,West,48,Personal Use,Yes,Online,4,0,3
+1320,Individual,Other,USA,North,42,Investment,No,Agent,4,1,2
+1321,Individual,Male,UK,North,59,Personal Use,Yes,Referral,2,0,2
+1322,Individual,Other,USA,West,36,Investment,No,Referral,3,1,3
+1323,Individual,Other,India,West,42,Investment,No,Referral,3,1,3
+1324,Individual,Male,Australia,North,31,Investment,No,Agent,1,1,2
+1325,Corporate,Female,UK,East,44,Personal Use,Yes,Advertisement,1,2,1
+1326,Individual,Female,UAE,Central,60,Investment,No,Agent,5,1,0
+1327,Individual,Female,UAE,Central,26,Personal Use,Yes,Online,2,0,0
+1328,Individual,Male,Canada,West,22,Investment,Yes,Advertisement,1,3,3
+1329,Individual,Other,USA,Central,34,Investment,No,Referral,1,1,0
+1330,Individual,Female,UK,North,42,Investment,No,Agent,2,1,2
+1331,Individual,Female,Canada,North,47,Investment,No,Referral,5,1,2
+1332,Individual,Male,UK,West,66,Investment,Yes,Referral,1,3,3
+1333,Individual,Female,USA,West,42,Personal Use,No,Online,5,1,3
+1334,Individual,Male,UAE,West,39,Personal Use,Yes,Advertisement,4,0,3
+1335,Individual,Other,India,East,58,Investment,No,Online,5,1,0
+1336,Individual,Male,UAE,Central,66,Investment,No,Online,3,1,0
+1337,Corporate,Male,Canada,West,53,Investment,Yes,Online,3,2,1
+1338,Individual,Male,Australia,South,57,Investment,Yes,Referral,5,3,0
+1339,Individual,Male,India,South,38,Personal Use,Yes,Online,3,0,0
+1340,Individual,Other,Canada,North,56,Investment,Yes,Online,4,3,2
+1341,Individual,Other,USA,Central,32,Personal Use,Yes,Advertisement,2,0,0
+1342,Individual,Female,India,West,42,Investment,Yes,Advertisement,3,3,3
+1343,Individual,Other,Canada,South,47,Personal Use,No,Online,3,1,0
+1344,Individual,Other,USA,Central,25,Investment,No,Advertisement,5,1,0
+1345,Individual,Female,UAE,North,55,Investment,Yes,Advertisement,4,3,2
+1346,Individual,Other,Australia,East,69,Personal Use,No,Online,2,1,0
+1347,Individual,Male,USA,Central,39,Investment,Yes,Referral,5,3,0
+1348,Individual,Male,UK,Central,61,Investment,No,Online,5,1,0
+1349,Individual,Female,USA,East,56,Investment,No,Advertisement,4,1,0
+1350,Individual,Female,USA,Central,62,Personal Use,Yes,Referral,2,0,0
+1351,Individual,Female,Australia,North,50,Investment,Yes,Agent,4,3,2
+1352,Corporate,Male,UK,North,50,Investment,Yes,Referral,2,2,1
+1353,Individual,Other,Canada,East,59,Personal Use,No,Advertisement,4,1,0
+1354,Individual,Male,Canada,West,63,Personal Use,Yes,Referral,5,0,3
+1355,Individual,Female,USA,South,42,Personal Use,No,Online,5,1,0
+1356,Individual,Other,UK,West,63,Investment,Yes,Agent,1,3,3
+1357,Individual,Other,UK,Central,34,Investment,No,Agent,3,1,0
+1358,Individual,Male,Australia,South,62,Investment,No,Agent,4,1,0
+1359,Corporate,Female,UAE,East,38,Personal Use,Yes,Advertisement,1,2,1
+1360,Individual,Male,Canada,East,30,Investment,No,Advertisement,3,1,0
+1361,Individual,Other,Australia,South,62,Investment,No,Agent,4,1,0
+1362,Individual,Male,India,North,22,Personal Use,Yes,Referral,2,0,2
+1363,Individual,Male,Canada,South,23,Personal Use,No,Agent,3,1,0
+1364,Individual,Female,Australia,Central,69,Personal Use,Yes,Referral,5,0,0
+1365,Corporate,Female,Canada,North,50,Personal Use,Yes,Referral,1,2,1
+1366,Individual,Other,UAE,East,54,Personal Use,Yes,Advertisement,3,0,0
+1367,Corporate,Male,India,South,31,Investment,Yes,Referral,3,2,1
+1368,Corporate,Male,UAE,West,61,Personal Use,No,Agent,5,2,1
+1369,Individual,Male,India,West,42,Investment,No,Advertisement,4,1,3
+1370,Individual,Other,USA,Central,49,Investment,No,Online,2,1,0
+1371,Individual,Other,Australia,West,32,Personal Use,Yes,Online,5,0,3
+1372,Individual,Female,India,South,55,Personal Use,No,Advertisement,2,1,0
+1373,Individual,Female,UAE,South,29,Personal Use,No,Agent,4,1,0
+1374,Individual,Female,Canada,West,43,Investment,Yes,Online,3,3,3
+1375,Individual,Male,India,South,29,Personal Use,Yes,Online,2,0,0
+1376,Individual,Male,Australia,Central,36,Personal Use,No,Referral,1,1,0
+1377,Corporate,Female,India,North,38,Personal Use,Yes,Referral,1,2,1
+1378,Individual,Male,UK,Central,44,Personal Use,Yes,Agent,5,0,0
+1379,Corporate,Female,Canada,Central,45,Personal Use,Yes,Advertisement,4,2,1
+1380,Individual,Other,Australia,South,66,Investment,Yes,Agent,5,3,0
+1381,Individual,Female,Australia,North,40,Investment,No,Advertisement,5,1,2
+1382,Individual,Other,USA,South,26,Investment,Yes,Online,5,3,0
+1383,Individual,Male,UAE,East,53,Personal Use,Yes,Referral,1,0,0
+1384,Corporate,Female,USA,South,65,Personal Use,Yes,Agent,1,2,1
+1385,Individual,Male,Australia,South,22,Personal Use,Yes,Agent,5,0,0
+1386,Corporate,Other,Canada,South,44,Investment,Yes,Advertisement,1,2,1
+1387,Individual,Other,India,North,58,Personal Use,Yes,Advertisement,4,0,2
+1388,Individual,Other,India,South,29,Personal Use,Yes,Agent,5,0,0
+1389,Individual,Male,Canada,North,34,Personal Use,Yes,Advertisement,1,0,2
+1390,Corporate,Male,Australia,West,29,Investment,No,Agent,2,2,1
+1391,Corporate,Male,India,East,44,Personal Use,Yes,Agent,5,2,1
+1392,Individual,Male,India,North,64,Investment,No,Agent,5,1,2
+1393,Individual,Other,India,West,22,Personal Use,Yes,Online,4,0,3
+1394,Individual,Other,UAE,North,66,Investment,Yes,Advertisement,3,3,2
+1395,Individual,Female,UAE,North,45,Investment,Yes,Referral,3,3,2
+1396,Corporate,Female,UK,East,56,Investment,Yes,Referral,4,2,1
+1397,Corporate,Male,USA,Central,45,Personal Use,No,Advertisement,4,2,1
+1398,Individual,Other,Canada,Central,38,Personal Use,Yes,Agent,4,0,0
+1399,Individual,Other,Canada,North,26,Investment,Yes,Referral,3,3,2
+1400,Individual,Other,Canada,South,41,Investment,No,Referral,4,1,0
+1401,Individual,Female,UK,West,42,Personal Use,No,Advertisement,1,1,3
+1402,Corporate,Female,UAE,South,61,Personal Use,Yes,Referral,5,2,1
+1403,Individual,Other,Australia,South,52,Investment,No,Agent,5,1,0
+1404,Corporate,Other,Australia,North,67,Personal Use,No,Advertisement,2,2,1
+1405,Individual,Other,UK,North,57,Personal Use,No,Agent,2,1,2
+1406,Corporate,Female,Australia,North,32,Personal Use,Yes,Referral,5,2,1
+1407,Individual,Other,Canada,North,36,Personal Use,Yes,Referral,1,0,2
+1408,Individual,Other,USA,Central,40,Investment,Yes,Agent,3,3,0
+1409,Corporate,Male,India,North,28,Personal Use,No,Online,3,2,1
+1410,Individual,Male,UAE,Central,49,Personal Use,Yes,Referral,1,0,0
+1411,Individual,Female,UAE,Central,64,Investment,No,Online,3,1,0
+1412,Corporate,Other,UK,North,26,Investment,Yes,Referral,4,2,1
+1413,Corporate,Other,UAE,East,26,Personal Use,Yes,Online,5,2,1
+1414,Individual,Male,Canada,West,51,Personal Use,No,Online,5,1,3
+1415,Individual,Female,Australia,South,53,Personal Use,Yes,Online,1,0,0
+1416,Individual,Male,Canada,Central,29,Personal Use,No,Agent,3,1,0
+1417,Individual,Male,UK,West,31,Investment,No,Online,2,1,3
+1418,Individual,Male,Canada,East,59,Investment,Yes,Online,2,3,0
+1419,Individual,Male,Australia,South,68,Investment,No,Online,3,1,0
+1420,Individual,Other,USA,South,53,Personal Use,Yes,Referral,2,0,0
+1421,Individual,Other,UK,Central,69,Personal Use,Yes,Online,1,0,0
+1422,Individual,Male,USA,North,49,Personal Use,No,Referral,1,1,2
+1423,Individual,Female,India,East,38,Personal Use,Yes,Online,3,0,0
+1424,Individual,Female,USA,Central,52,Investment,No,Online,2,1,0
+1425,Individual,Female,India,East,29,Investment,Yes,Agent,1,3,0
+1426,Individual,Female,India,North,61,Personal Use,Yes,Referral,1,0,2
+1427,Individual,Male,USA,North,46,Investment,Yes,Online,4,3,2
+1428,Corporate,Other,UK,Central,30,Personal Use,Yes,Referral,4,2,1
+1429,Individual,Female,Australia,North,23,Personal Use,Yes,Referral,1,0,2
+1430,Individual,Male,Canada,West,36,Investment,No,Advertisement,3,1,3
+1431,Individual,Female,Canada,South,24,Personal Use,No,Agent,5,1,0
+1432,Individual,Female,Australia,Central,57,Personal Use,No,Agent,5,1,0
+1433,Individual,Male,India,East,25,Investment,No,Agent,1,1,0
+1434,Individual,Other,India,West,35,Personal Use,No,Advertisement,1,1,3
+1435,Individual,Other,UK,Central,62,Personal Use,No,Advertisement,1,1,0
+1436,Individual,Male,UAE,North,62,Investment,Yes,Agent,3,3,2
+1437,Individual,Other,USA,North,46,Personal Use,Yes,Advertisement,4,0,2
+1438,Corporate,Male,India,North,31,Investment,No,Advertisement,1,2,1
+1439,Individual,Male,Canada,North,42,Personal Use,No,Advertisement,1,1,2
+1440,Individual,Male,UK,East,57,Investment,Yes,Agent,2,3,0
+1441,Individual,Other,USA,West,33,Investment,Yes,Agent,3,3,3
+1442,Corporate,Male,UK,South,48,Investment,Yes,Agent,1,2,1
+1443,Individual,Female,USA,East,61,Personal Use,No,Advertisement,2,1,0
+1444,Individual,Other,USA,East,23,Investment,No,Agent,5,1,0
+1445,Corporate,Other,Australia,South,34,Investment,No,Advertisement,1,2,1
+1446,Corporate,Other,India,South,53,Investment,Yes,Online,1,2,1
+1447,Corporate,Other,UK,North,52,Investment,Yes,Advertisement,2,2,1
+1448,Individual,Female,UK,East,37,Investment,No,Referral,3,1,0
+1449,Individual,Other,Australia,Central,53,Personal Use,No,Agent,1,1,0
+1450,Individual,Other,Canada,South,53,Personal Use,Yes,Agent,5,0,0
+1451,Individual,Male,Canada,South,55,Personal Use,Yes,Referral,1,0,0
+1452,Individual,Other,India,West,32,Personal Use,Yes,Advertisement,5,0,3
+1453,Individual,Female,India,Central,31,Personal Use,Yes,Online,4,0,0
+1454,Corporate,Female,UAE,Central,36,Personal Use,No,Referral,4,2,1
+1455,Individual,Female,Australia,South,38,Personal Use,Yes,Referral,5,0,0
+1456,Individual,Female,Canada,North,61,Investment,Yes,Advertisement,3,3,2
+1457,Individual,Other,USA,West,39,Personal Use,Yes,Agent,1,0,3
+1458,Individual,Other,UK,Central,30,Investment,No,Advertisement,1,1,0
+1459,Individual,Female,India,South,46,Investment,No,Referral,4,1,0
+1460,Individual,Female,UK,Central,61,Personal Use,Yes,Referral,5,0,0
+1461,Individual,Other,UK,West,35,Investment,Yes,Agent,1,3,3
+1462,Individual,Female,UAE,West,46,Investment,Yes,Agent,1,3,3
+1463,Individual,Male,Canada,East,43,Investment,No,Agent,3,1,0
+1464,Individual,Female,India,South,51,Investment,No,Advertisement,2,1,0
+1465,Corporate,Female,UK,West,41,Personal Use,No,Agent,4,2,1
+1466,Individual,Male,India,East,42,Personal Use,Yes,Referral,4,0,0
+1467,Individual,Male,USA,East,65,Personal Use,No,Referral,2,1,0
+1468,Corporate,Other,UAE,Central,53,Personal Use,Yes,Online,1,2,0
+1469,Individual,Other,USA,Central,67,Personal Use,Yes,Advertisement,3,0,0
+1470,Corporate,Male,India,East,42,Personal Use,Yes,Online,3,2,1
+1471,Individual,Male,India,Central,56,Personal Use,No,Referral,4,1,0
+1472,Corporate,Other,Canada,West,53,Personal Use,Yes,Online,3,2,1
+1473,Individual,Female,UK,North,51,Personal Use,No,Referral,2,1,2
+1474,Corporate,Male,UK,West,60,Personal Use,No,Online,1,2,1
+1475,Individual,Other,USA,East,33,Investment,Yes,Agent,2,3,0
+1476,Corporate,Female,UAE,East,62,Personal Use,Yes,Online,5,2,1
+1477,Individual,Male,Australia,West,68,Investment,No,Agent,4,1,3
+1478,Individual,Female,UK,Central,39,Investment,Yes,Agent,3,3,0
+1479,Corporate,Other,Canada,Central,42,Investment,No,Advertisement,5,2,1
+1480,Individual,Male,USA,East,34,Investment,Yes,Agent,3,3,0
+1481,Individual,Female,USA,South,42,Personal Use,No,Agent,1,1,0
+1482,Individual,Male,Australia,Central,29,Investment,No,Online,1,1,0
+1483,Individual,Female,Canada,West,67,Personal Use,No,Referral,1,1,3
+1484,Individual,Other,UAE,Central,61,Personal Use,No,Advertisement,3,1,0
+1485,Individual,Other,Canada,West,67,Investment,Yes,Agent,5,3,3
+1486,Corporate,Male,UAE,East,28,Personal Use,Yes,Advertisement,1,2,1
+1487,Individual,Female,Canada,Central,44,Investment,No,Online,5,1,0
+1488,Individual,Male,Canada,West,65,Investment,No,Agent,3,1,3
+1489,Corporate,Male,India,East,53,Personal Use,Yes,Online,5,2,1
+1490,Corporate,Female,USA,South,32,Personal Use,Yes,Advertisement,3,2,1
+1491,Individual,Female,Canada,West,43,Investment,Yes,Online,3,3,3
+1492,Individual,Female,Australia,South,43,Personal Use,Yes,Advertisement,4,0,0
+1493,Individual,Other,Canada,South,64,Personal Use,Yes,Online,3,0,0
+1494,Individual,Male,UK,North,46,Personal Use,Yes,Advertisement,3,0,2
+1495,Individual,Male,USA,Central,43,Investment,No,Referral,2,1,0
+1496,Individual,Other,UK,West,49,Investment,Yes,Online,1,3,3
+1497,Individual,Female,USA,South,50,Personal Use,Yes,Online,4,0,0
+1498,Individual,Other,UK,North,34,Personal Use,No,Referral,4,1,2
+1499,Corporate,Other,Canada,East,39,Personal Use,Yes,Referral,4,2,1
+1500,Corporate,Other,Canada,West,23,Personal Use,Yes,Online,2,2,1
